@@ -89,6 +89,13 @@ Some links to third party resources which might be of interest to the pixel arti
 
 A free browser tool for resizing existing sprites. Use nearest-neighbor at whole-number scales to preserve the original hard edges and colors. Images are processed locally.
 
+### PixelFx Studio
+
+- https://pixelfx.io/
+- https://github.com/patch-gg/pixelfx
+
+A free, MIT-licensed library of 244 pixel-art effects for 2D games (fire, explosions, slashes, magic, weather, pickups). Effects can be previewed and recolored in the browser, then downloaded as transparent PNG spritesheets with animation JSON, or played with the dependency-free JavaScript runtime.
+
 ## Color Tools
 
 ### PaletteMaker
